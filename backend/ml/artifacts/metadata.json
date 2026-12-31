@@ -1,0 +1,25 @@
+{
+  "selected_model": "Multinomial Naive Bayes",
+  "algorithm": "Multinomial Naive Bayes",
+  "trained_at": "2026-12-31T05:35:29.440080+00:00",
+  "dataset_size": 1056,
+  "train_size": 844,
+  "test_size": 212,
+  "categories": [
+    "Appliances",
+    "Cleaning",
+    "Electrical",
+    "HVAC",
+    "Pest Control",
+    "Plumbing",
+    "Security",
+    "Structural Maintenance"
+  ],
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "tfidf_features": 3378,
+  "ngram_range": [
+    1,
+    2
+  ]
+}

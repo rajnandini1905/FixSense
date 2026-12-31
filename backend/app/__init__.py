@@ -1,0 +1,1 @@
+"""FixSense FastAPI backend package."""
